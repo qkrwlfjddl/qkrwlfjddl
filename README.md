@@ -66,7 +66,6 @@ View →
 
 ### 🛠️ Tech Stack
 
-🛠️ Tech Stack
 <table>
   <tr>
     <th>🔧 Language</th>
