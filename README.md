@@ -79,7 +79,7 @@ View →
   <tr>
     <td align="center" valign="top">
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"><br>
-      <img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white"><br>
+      <img src="https://img.shields.io/badge/%53%51%4C-4479A1?style=flat&logo=postgresql&logoColor=white"><br>
       <img src="https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white">
     </td>
     <td align="center" valign="top">
