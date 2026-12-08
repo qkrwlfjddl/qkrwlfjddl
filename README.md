@@ -19,7 +19,7 @@
       <a href="https://github.com/qkrwlfjddl/HANA-BQ-ApacheAirflow">View →</a>
     </td>
     <td align="center" width="33%">
-      <h3>⚙️ HANA AD Automation</h3>
+      <h3>⚙️ AD Automation</h3>
       <strong>광고비 데이터 업로드 자동화</strong><br>
       Excel · Streamlit · BigQuery<br><br>
       <a href="https://github.com/qkrwlfjddl/hana_AD_automation">View →</a>
