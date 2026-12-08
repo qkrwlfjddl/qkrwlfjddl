@@ -12,20 +12,26 @@
       Data Mart · BI · AI/RAG<br><br>
       <a href="https://github.com/qkrwlfjddl/Business-Data-AI-Dashboard">View →</a>
     </td>
-    <td align="center" width="33%">
-      <h3>⚙️ HANA AD Automation</h3>
-      <strong>광고비 데이터 업로드 자동화</strong><br>
-      Excel · Streamlit · BigQuery<br><br>
-      <a href="https://github.com/qkrwlfjddl/hana_AD_automation">View →</a>
-    </td>
-    <td align="center" width="33%">
+     <td align="center" width="33%">
       <h3>🔄 HANA → BigQuery</h3>
       <strong>Airflow 기반 데이터 파이프라인</strong><br>
       ETL · Data Engineering<br><br>
       <a href="https://github.com/qkrwlfjddl/HANA-BQ-ApacheAirflow">View →</a>
     </td>
+    <td align="center" width="33%">
+      <h3>⚙️ HANA AD Automation</h3>
+      <strong>광고비 데이터 업로드 자동화</strong><br>
+      Excel · Streamlit · BigQuery<br><br>
+      <a href="https://github.com/qkrwlfjddl/hana_AD_automation">View →</a>
+    </td> 
   </tr>
   <tr>
+     <td align="center" width="33%">
+      <h3>🔐 Intranet Login Integration</h3>
+      <strong>사내 인트라넷 인증 및 권한 연동</strong><br>
+      SSO · Authentication · Access Control<br><br>
+      <a href="https://github.com/qkrwlfjddl/intranet-logi">View →</a>
+    </td>
     <td align="center" width="33%">
       <h3>📊 Marketing KPI &amp; AI</h3>
       <strong>고객 행동 · 마케팅 성과 분석</strong><br>
@@ -38,12 +44,7 @@
       Naver API · Google Trends · Streamlit<br><br>
       <a href="https://github.com/qkrwlfjddl/naver_google_trend">View →</a>
     </td>
-    <td align="center" width="33%">
-      <h3>🔐 Intranet Login Integration</h3>
-      <strong>사내 인트라넷 인증 및 권한 연동</strong><br>
-      SSO · Authentication · Access Control<br><br>
-      <a href="https://github.com/qkrwlfjddl/intranet-logi">View →</a>
-    </td>
+   
   </tr>
 </table>
 
