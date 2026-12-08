@@ -67,6 +67,8 @@ View →
 
 ### 🛠️ Tech Stack
 
+### 🛠️ Tech Stack
+
 <table>
   <tr>
     <th>🔧 Language</th>
@@ -77,7 +79,7 @@ View →
   <tr>
     <td align="center" valign="top">
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"><br>
-      <img src="https://img.shields.io/badge/SQL-669DF6?style=flat&logo=googlebigquery&logoColor=white"><br>
+      <img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white"><br>
       <img src="https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white">
     </td>
     <td align="center" valign="top">
@@ -86,17 +88,19 @@ View →
       <img src="https://img.shields.io/badge/SAP%20HANA-0FAAFF?style=flat&logo=sap&logoColor=white">
     </td>
     <td align="center" valign="top">
-      <img src="https://img.shields.io/badge/Airflow%20(Composer)-017CEE?style=flat&logo=apacheairflow&logoColor=white"><br>
+      <img src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat&logo=apacheairflow&logoColor=white"><br>
       <img src="https://img.shields.io/badge/Cloud%20Run-4285F4?style=flat&logo=googlecloud&logoColor=white"><br>
       <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white"><br>
       <img src="https://img.shields.io/badge/Cloud%20Build-4285F4?style=flat&logo=googlecloud&logoColor=white">
     </td>
     <td align="center" valign="top">
       <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white"><br>
-      <img src="https://img.shields.io/badge/Vertex%20AI%20·%20Gemini-8E75B2?style=flat&logo=googlegemini&logoColor=white">
+      <img src="https://img.shields.io/badge/Vertex%20AI-4285F4?style=flat&logo=googlecloud&logoColor=white"><br>
+      <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat&logo=googlegemini&logoColor=white">
     </td>
   </tr>
 </table>
+
 
 
 </div>
